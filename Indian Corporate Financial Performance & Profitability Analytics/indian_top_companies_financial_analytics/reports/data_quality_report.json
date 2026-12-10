@@ -1,0 +1,12 @@
+{
+  "source_file": "Top Company.csv",
+  "rows": 50,
+  "columns": 8,
+  "duplicate_company_names": 0,
+  "missing_state_controlled": 30,
+  "missing_revenue": 0,
+  "missing_growth_after_parse": 0,
+  "missing_profit_after_parse": 0,
+  "negative_profit_companies": 7,
+  "date_column_available": false
+}

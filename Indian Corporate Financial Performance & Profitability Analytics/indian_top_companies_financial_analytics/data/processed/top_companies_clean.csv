@@ -1,0 +1,51 @@
+rank,company_name,industry,revenue_inr_crore,revenue_growth_pct,profit_inr_crore,profit_margin_pct,headquarters,state_controlled,profitability_status,revenue_band,rank_band
+1,Indian Oil Corporation,Oil and gas,424321,13.2,22189,5.229295745438005,New Delhi,Yes,Profitable,Above ₹200k Cr,Top 10
+2,Reliance Industries Limited,Oil and gas,410295,28.2,36075,8.792454209775894,Mumbai,Not specified,Profitable,Above ₹200k Cr,Top 10
+3,Oil and Natural Gas Corporation,Oil and gas,333143,11.0,22106,6.6355889212740475,New Delhi,Yes,Profitable,Above ₹200k Cr,Top 10
+4,State Bank of India,Banking,306528,2.6,-4556,-1.486324250965654,Mumbai,Yes,Loss-making,Above ₹200k Cr,Top 10
+5,Tata Motors,Automotive,301175,7.9,8989,2.9846434797044905,Mumbai,Not specified,Profitable,Above ₹200k Cr,Top 10
+6,Bharat Petroleum,Oil and gas,238638,13.7,9009,3.775174113091796,Mumbai,Yes,Profitable,Above ₹200k Cr,Top 10
+7,Hindustan Petroleum,Oil and gas,221693,13.4,7218,3.2558538158624764,Mumbai,Yes,Profitable,Above ₹200k Cr,Top 10
+8,Rajesh Exports,Gems and jewellery,187748,22.5,1266,0.6743081151330507,Bangalore,Not specified,Profitable,₹100k–₹200k Cr,Top 10
+9,Tata Steel,Iron and steel,147192,25.3,13434,9.126854720365237,Mumbai,Not specified,Profitable,₹100k–₹200k Cr,Top 10
+10,Coal India,Metals and mining,132897,5.3,7020,5.282286281857378,Kolkata,Yes,Profitable,₹100k–₹200k Cr,Top 10
+11,Tata Consultancy Services,Infotech,126745,3.6,25826,20.376346206950966,Mumbai,Not specified,Profitable,₹100k–₹200k Cr,11–25
+12,Larsen & Toubro,Capital goods,122743,10.6,7370,6.00441573042862,Mumbai,Not specified,Profitable,₹100k–₹200k Cr,11–25
+13,Hindalco Industries,Metals and mining,120428,15.5,6083,5.051150895140665,Mumbai,Not specified,Profitable,₹100k–₹200k Cr,11–25
+14,ICICI Bank,Banking,118969,4.9,7712,6.482360951172154,Mumbai,Not specified,Profitable,₹100k–₹200k Cr,11–25
+15,Vedanta Resources,Metals and mining,102192,30.8,10342,10.120165962110537,"London, UK",Not specified,Profitable,₹100k–₹200k Cr,11–25
+16,HDFC Bank,Banking,101344,17.6,18510,18.26452478686454,Mumbai,Not specified,Profitable,₹100k–₹200k Cr,11–25
+17,Mahindra & Mahindra,Automotive,96377,12.2,7510,7.792315593969515,Mumbai,Not specified,Profitable,₹50k–₹100k Cr,11–25
+18,NTPC Limited,Utilities,90144,7.7,10544,11.69684061057863,New Delhi,Yes,Profitable,₹50k–₹100k Cr,11–25
+19,Bharti Airtel,Telecommunication,86704,13.0,1099,1.2675309097619487,New Delhi,Not specified,Profitable,₹50k–₹100k Cr,11–25
+20,Maruti Suzuki India,Automotive,81978,15.6,7880,9.612335016711802,New Delhi,Not specified,Profitable,₹50k–₹100k Cr,11–25
+21,Infosys,Infotech,73762,3.1,16029,21.73070144518858,Bangalore,Not specified,Profitable,₹50k–₹100k Cr,11–25
+22,Nayara Energy,Oil and gas,73015,10.7,576,0.7888789974662741,Mumbai,Not specified,Profitable,₹50k–₹100k Cr,11–25
+23,HDFC,Financials,72596,18.9,16255,22.391040828695797,Mumbai,Not specified,Profitable,₹50k–₹100k Cr,11–25
+24,JSW Steel Ltd,Iron and steel,70148,22.6,6214,8.858413639733136,Mumbai,Not specified,Profitable,₹50k–₹100k Cr,11–25
+25,Axis Bank,Banking,58477,1.5,456,0.7797937650700275,Mumbai,Yes,Profitable,₹50k–₹100k Cr,11–25
+26,Steel Authority of India,Iron and steel,57626,28.8,-281,-0.4876271127616007,New Delhi,Yes,Loss-making,₹50k–₹100k Cr,26–50
+27,Punjab National Bank,Banking,57608,0.7,-12130,-21.056103318983475,New Delhi,Yes,Loss-making,₹50k–₹100k Cr,26–50
+28,Grasim Industries,Diversified,57273,54.9,2679,4.677596773348698,Mumbai,Not specified,Profitable,₹50k–₹100k Cr,26–50
+29,Wipro,Infotech,56986,1.6,8003,14.043800231635839,Bangalore,Not specified,Profitable,₹50k–₹100k Cr,26–50
+30,Motherson Sumi Systems,Automotive,56839,32.7,1597,2.8096905293900316,Noida,Not specified,Profitable,₹50k–₹100k Cr,26–50
+31,GAIL,Oil and gas,55503,11.6,4799,8.646379474983334,New Delhi,Yes,Profitable,₹50k–₹100k Cr,26–50
+32,Bank of Baroda,Banking,54048,3.1,-1887,-3.491341030195382,Vadodara,Yes,Loss-making,₹50k–₹100k Cr,26–50
+33,HCL Technologies,Infotech,51695,6.3,8721,16.87010349163362,Noida,Not specified,Profitable,₹50k–₹100k Cr,26–50
+34,MRPL,Oil and gas,50209,8.9,1993,3.9694078750821564,Mangalore,Yes,Profitable,₹50k–₹100k Cr,26–50
+35,Canara Bank,Banking,48743,1.2,-3951,-8.10577929138543,Bangalore,Yes,Loss-making,Below ₹50k Cr,26–50
+36,ITC Limited,Consumer goods,44674,1.6,11271,25.229439942695976,Kolkata,Not specified,Profitable,Below ₹50k Cr,26–50
+37,Bank of India,Banking,44158,4.8,-5961,-13.499252683545452,Mumbai,Yes,Loss-making,Below ₹50k Cr,26–50
+38,General Insurance Corporation of India,Insurance,43555,38.9,3146,7.22305131443003,Mumbai,Yes,Profitable,Below ₹50k Cr,26–50
+39,Kotak Mahindra Bank,Banking,38813,14.2,6201,15.976605776415118,Mumbai,Not specified,Profitable,Below ₹50k Cr,26–50
+40,Union Bank of India,Banking,38413,0.4,-5212,-13.568323223908575,Mumbai,Yes,Loss-making,Below ₹50k Cr,26–50
+41,Hindustan Unilever,Consumer goods,36088,7.1,5214,14.44801596098426,Mumbai,Not specified,Profitable,Below ₹50k Cr,26–50
+42,Vodafone India,Telecommunication,34855,18.9,7766,22.280877922823127,Mumbai,Not specified,Profitable,Below ₹50k Cr,26–50
+43,Tata Power,Utilities,33213,12.8,2477,7.457923102399663,Mumbai,Not specified,Profitable,Below ₹50k Cr,26–50
+44,Chennai Petroleum Corporation,Oil and gas,33187,20.0,927,2.7932624220327233,Chennai,Yes,Profitable,Below ₹50k Cr,26–50
+45,Hero MotoCorp,Automotive,33141,12.9,3720,11.224766905042092,New Delhi,Not specified,Profitable,Below ₹50k Cr,26–50
+46,Tech Mahindra,Infotech,32190,7.6,3800,11.804908356632495,Pune,Not specified,Profitable,Below ₹50k Cr,26–50
+47,UltraTech Cement,Cement,32106,23.7,2222,6.9208247679561445,Mumbai,Not specified,Profitable,Below ₹50k Cr,26–50
+48,Petronet LNG,Oil and gas,30949,23.9,2110,6.817667776018611,New Delhi,Yes,Profitable,Below ₹50k Cr,26–50
+49,Power Grid Corporation of India,Utilities,30908,16.1,8198,26.52387731331694,Gurgaon,Yes,Profitable,Below ₹50k Cr,26–50
+50,Bajaj Finserv,Financials,30599,24.9,2741,8.957809078728063,Pune,Not specified,Profitable,Below ₹50k Cr,26–50

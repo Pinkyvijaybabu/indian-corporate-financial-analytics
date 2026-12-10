@@ -1,0 +1,9 @@
+{
+  "companies": 50,
+  "industries": 15,
+  "total_revenue_inr_crore": 5182631.0,
+  "total_profit_inr_crore": 323319.0,
+  "average_revenue_growth_pct": 14.18,
+  "overall_profit_margin_pct": 6.24,
+  "loss_making_companies": 7
+}
